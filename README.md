@@ -1,36 +1,163 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 GrowEasy AI CSV Importer
 
-## Getting Started
+An AI-powered CSV Importer built using Next.js, Node.js, Express, and Google Gemini AI.
 
-First, run the development server:
+The application allows users to upload CSV files, preview the data, automatically convert it into the GrowEasy CRM format using AI, and download the transformed data as JSON.
+
+---
+
+## ✨ Features
+
+- Upload CSV files
+- Preview CSV before importing
+- AI-powered CSV to CRM conversion
+- Automatic field mapping using Google Gemini AI
+- Display converted CRM records
+- Download CRM data as JSON
+- Responsive modern UI
+- Loading indicator while AI processes data
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Axios
+- PapaParse
+
+### Backend
+
+- Node.js
+- Express.js
+- Multer
+- Google Gemini AI API
+- dotenv
+
+---
+
+## 📁 Project Structure
+
+```
+groweasy-csv-importer/
+
+├── app/
+│   └── page.tsx
+│
+├── components/
+│   ├── PreviewTable.tsx
+│   └── CRMTable.tsx
+│
+├── backend/
+│   ├── controllers/
+│   │     uploadController.js
+│   │
+│   ├── routes/
+│   │     uploads.js
+│   │
+│   ├── services/
+│   │     csvService.js
+│   │     aiService.js
+│   │
+│   ├── uploads/
+│   ├── .env
+│   └── server.js
+│
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙ Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/DEEKSHITH05062003/groweasy-csv-importer.git
+```
+
+Move into the project
+
+```bash
+cd groweasy-csv-importer
+```
+
+Install frontend dependencies
+
+```bash
+npm install
+```
+
+Install backend dependencies
+
+```bash
+cd backend
+npm install
+```
+
+---
+
+## ▶ Running the Project
+
+### Start Backend
+
+```bash
+cd backend
+node server.js
+```
+
+Backend runs on:
+
+```
+http://localhost:5000
+```
+
+### Start Frontend
+
+Open another terminal
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Frontend runs on
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🤖 AI Workflow
 
-To learn more about Next.js, take a look at the following resources:
+1. Upload CSV
+2. Preview Data
+3. Send CSV to Backend
+4. Gemini AI maps fields
+5. CRM JSON is returned
+6. Display CRM Table
+7. Download CRM JSON
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📸 Screenshots
 
-## Deploy on Vercel
+Add screenshots of:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Home Page
+- CSV Preview
+- AI CRM Output
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 👨‍💻 Author
+
+**Deekshith Naik**
+
+GitHub:
+https://github.com/DEEKSHITH05062003
